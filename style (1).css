@@ -1,0 +1,178 @@
+/* إعدادات عامة والخطوط */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f9;
+    color: #2c3e50;
+    line-height: 1.8;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* تنسيق الترويسة (Header) */
+.main-header {
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    color: #ffffff;
+    text-align: center;
+    padding: 40px 20px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.main-header h1 {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    opacity: 0.9;
+    margin-bottom: 25px;
+}
+
+/* أزرار التفاعل */
+.interactive-controls {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    padding: 10px 20px;
+    font-size: 1rem;
+    font-family: inherit;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 0.2s, opacity 0.2s;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    opacity: 0.95;
+}
+
+.primary-btn {
+    background-color: #27ae60;
+    color: white;
+}
+
+.secondary-btn {
+    background-color: #f39c12;
+    color: white;
+}
+
+.outline-btn {
+    background-color: transparent;
+    border: 2px solid #ffffff;
+    color: #ffffff;
+}
+
+/* صندوق رسالة الترحيب */
+.welcome-box {
+    margin-top: 20px;
+    font-size: 1.15rem;
+    font-weight: bold;
+    color: #ffeb3b;
+    min-height: 28px;
+}
+
+/* الحاوية والبطاقات */
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.card {
+    background-color: #ffffff;
+    padding: 25px 30px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    border-right: 5px solid #2a5298;
+    transition: background-color 0.3s ease;
+}
+
+.card h2 {
+    color: #1e3c72;
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 8px;
+}
+
+.card ul {
+    padding-right: 20px;
+}
+
+.card li {
+    margin-bottom: 8px;
+}
+
+/* تنسيق الجداول */
+.table-responsive {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: right;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background-color: #2a5298;
+    color: white;
+}
+
+/* التذييل (Footer) */
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    background-color: #e9ecef;
+    color: #555;
+    font-size: 0.95rem;
+}
+
+/* الوضع الليلي (Dark Mode) */
+body.dark-mode {
+    background-color: #121212;
+    color: #e0e0e0;
+}
+
+body.dark-mode .card {
+    background-color: #1e1e1e;
+    border-right-color: #4dabf7;
+}
+
+body.dark-mode .card h2 {
+    color: #4dabf7;
+    border-bottom-color: #333;
+}
+
+body.dark-mode th {
+    background-color: #1e3c72;
+}
+
+body.dark-mode td {
+    border-bottom-color: #333;
+}
+
+body.dark-mode footer {
+    background-color: #1a1a1a;
+    color: #aaa;
+}

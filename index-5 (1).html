@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أساسيات تصميم وتطوير صفحات الويب التفاعلية</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <h1>أساسيات تصميم وتطوير صفحات الويب التفاعلية باستخدام HTML وCSS وJavaScript</h1>
+        <p class="subtitle">إعداد الطالب:     شريين شادى نبيل صديق الجبروني | بإشراف: د/ مها زغلول</p>
+        
+        <div class="interactive-controls">
+            <button id="welcomeBtn" class="btn primary-btn">اضغط للترحيب 👋</button>
+            <button id="themeBtn" class="btn secondary-btn">تبديل الوضع الليلي 🌙</button>
+            <button id="toggleInfoBtn" class="btn outline-btn">إخفاء / إظهار المراجع</button>
+        </div>
+
+        <p id="welcomeMessage" class="welcome-box"></p>
+    </header>
+
+    <main class="container">
+        <!-- القسم الأول: المقدمة -->
+        <section class="card">
+            <h2>1. مقدمة البحث</h2>
+            <p>
+                تُعد صفحات الويب التفاعلية الركيزة الأساسية للتواصل والوصول إلى المعلومات في العصر الرقمي الحديث، حيث يتكامل فيها <strong>HTML</strong> لبناء الهيكل والمحتوى الأساسي، و<strong>CSS</strong> لإضفاء التنسيق البصري والألوان والخطوط المتناسقة، و<strong>JavaScript</strong> لإضافة التفاعل والحيوية التي تجعل تجربة المستخدم أكثر سلاسة وفعالية. ومن خلال هذا البحث نستعرض أهم مفاهيم تطوير الويب وكيفية تطبيق هذه التقنيات معاً لبناء صفحة منظمة ومتجاوبة.
+            </p>
+            <!-- لو حطيت صورة باسم chart.jpg جوه فولدر images سيب السطر الجاي، ولو مفيش صورة امسحه -->
+           <img src="pic.jpg" alt="مخطط توضيحي لتقنيات تطوير الويب" class="research-img" style="display: block; max-width: 500px; width: 100%; height: auto; margin: 16px auto 0; border-radius: 10px;">
+        </section>
+
+        <!-- القسم الثاني: المحاور الأساسية -->
+        <section class="card">
+            <h2>2. المحاور الرئيسية للدراسة</h2>
+            <ul>
+                <li><strong>المحور الأول:</strong> بناء هيكل الصفحة وتنظيم المحتوى الدلالي باستخدام لغة <strong>HTML</strong>.</li>
+                <li><strong>المحور الثاني:</strong> التنسيق البصري، اختيار الألوان والخطوط، وتصميم الصفحات المتجاوبة باستخدام <strong>CSS</strong>.</li>
+                <li><strong>المحور الثالث:</strong> إضافة التفاعل والحيوية ومعالجة الأحداث للمستخدم باستخدام <strong>JavaScript</strong>.</li>
+            </ul>
+        </section>
+
+        <!-- القسم الثالث: جدول البيانات -->
+        <section class="card">
+            <h2>3. ملخص البيانات والمقارنات</h2>
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>التقنية</th>
+                            <th>الدور الأساسي</th>
+                            <th>التأثير في الصفحة</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>HTML</td>
+                            <td>تحديد هيكل وعناصر الصفحة الأساسية</td>
+                            <td>أساس البناء</td>
+                        </tr>
+                        <tr>
+                            <td>CSS</td>
+                            <td>تنسيق الألوان والخطوط والمسافات والتجاوب</td>
+                            <td>تحسين المظهر</td>
+                        </tr>
+                        <tr>
+                            <td>JavaScript</td>
+                            <td>إضافة الأزرار والتفاعلات والرسائل الديناميكية</td>
+                            <td>زيادة الحيوية</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- القسم الرابع: المراجع -->
+        <section id="referencesSection" class="card">
+            <h2>4. المراجع والمصادر</h2>
+            <p>1. MDN Web Docs – التوثيق الرسمي لتقنيات HTML وCSS وJavaScript.</p>
+            <p>2. W3Schools – مراجع وأمثلة تطبيقية لتصميم وتطوير صفحات الويب التفاعلية.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>جميع الحقوق محفوظة &copy; 2026 - إعداد الطالب:  شريين شادى</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
